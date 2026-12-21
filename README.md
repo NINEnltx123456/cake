@@ -7,7 +7,7 @@
 - รหัสนักศึกษา: 67202040123
 
 ## ลิงก์
-- GitHub: https://github.com/NINEnltx123456/mobile-midterm-67202040123
+- GitHub: https://github.com/NINEnltx123456/cake
 - เว็บที่ใช้งานได้จริง (Vercel): https://cake-tau-three.vercel.app/
 
 ## ฟีเจอร์
